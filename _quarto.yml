@@ -31,6 +31,11 @@ website:
         target: blank  # opens in new window
         text: Candy Dashboard
         
+      - icon: egg-fill
+        href: https://pcheng-cham.github.io/CS201-dashboards/eggs.html
+        target: blank
+        text: Egg Dashboard
+        
   page-footer:
     background: info
     left: (NOT) Copyrighted by the Flying Spaghetti Monster in Space
