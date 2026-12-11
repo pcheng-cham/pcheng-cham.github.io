@@ -18,10 +18,6 @@ about:
     - text: qwertyuiop@asdf.ghjkl
       icon: envelope
       href: mailto:qwertyuiop@asdf.ghjkl
-    - icon: egg-fill
-      href: https://pcheng-cham.github.io/CS201-dashboards/eggs.html
-      target: blank
-      text: Egg Dashboard
 ---
 
 ## [P Cheng's website for an assignment of the CS-201 class]{.underline}
