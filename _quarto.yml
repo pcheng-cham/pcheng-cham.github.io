@@ -10,11 +10,13 @@ website:
     right:
       - href: index.qmd
         text: Home
-        
-      - about.qmd
-      
-      - resume.qmd
-      
+
+      - href: about.qmd
+        text: About
+
+      - href: resume.qmd
+        text: Resume
+
       - icon: github
         href: http://github.com/pcheng-cham
         target: blank  # opens in new window
@@ -30,7 +32,6 @@ website:
         href: https://pcheng-cham.github.io/CS201-dashboards/candy.html
         target: blank  # opens in new window
         text: Candy Dashboard
-        
       - icon: egg-fill
         href: https://pcheng-cham.github.io/CS201-dashboards/eggs.html
         target: blank
